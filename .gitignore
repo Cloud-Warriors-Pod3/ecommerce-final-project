@@ -33,7 +33,7 @@ coverage
 out/
 build
 next-env.d.ts
-vendor/
+# vendor/
 composer.lock
 .venv
 .dockerhub.env
